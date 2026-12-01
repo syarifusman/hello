@@ -1,0 +1,9 @@
+<resources>
+    <color name="brand">#0E5E6F</color>
+    <color name="brand_dark">#08404C</color>
+    <color name="accent">#F2A541</color>
+    <color name="ok_green">#2E7D32</color>
+    <color name="warn_amber">#B26A00</color>
+    <color name="warn_red">#C62828</color>
+    <color name="launcher_bg">#0E5E6F</color>
+</resources>

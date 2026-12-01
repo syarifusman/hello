@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Lantang</string>
+    <string name="subtitle">Penguat volume suara untuk musik, video, dan panggilan media</string>
+    <string name="label_gain">Tingkat penguatan</string>
+    <string name="label_enable">Aktifkan penguat</string>
+    <string name="preset_normal">Sedang (+8 dB)</string>
+    <string name="preset_strong">Kuat (+12 dB)</string>
+    <string name="btn_max_volume">Setel volume media ke maksimum</string>
+    <string name="label_status">Status</string>
+
+    <string name="warn_low">Aman — peningkatan ringan, distorsi minimal.</string>
+    <string name="warn_mid">Sedang — suara jauh lebih keras; perhatikan bila mulai pecah.</string>
+    <string name="warn_high">Tinggi — risiko suara pecah dan speaker cepat aus. Jangan dipakai lama dengan earphone.</string>
+
+    <string name="status_off">Penguat tidak aktif.</string>
+    <string name="status_global_ok">✔ Penguat global aktif (seluruh audio media).</string>
+    <string name="status_global_fail">✖ Penguat global ditolak sistem — hanya aplikasi pemutar yang mendukung yang diperkuat.</string>
+    <string name="status_sessions">Sesi pemutar yang terhubung: %1$d</string>
+
+    <string name="channel_name">Penguat volume</string>
+    <string name="notif_title">Lantang aktif</string>
+    <string name="notif_text">Penguatan +%1$.1f dB</string>
+    <string name="notif_stop">Matikan</string>
+
+    <string name="toast_on">Penguat diaktifkan</string>
+    <string name="toast_off">Penguat dimatikan</string>
+    <string name="toast_fail">Gagal mengaktifkan: %1$s</string>
+
+    <string name="tips_title">Saran agar efektif di Xiaomi</string>
+    <string name="tips_body">• Izinkan \"Mulai otomatis\" (Autostart) untuk Lantang dan setel Penghemat baterai ke \"Tanpa batasan\", agar layanan tidak dimatikan sistem.\n• Jika status global ditolak, putar ulang lagu/video setelah penguat aktif agar sesi pemutar terdeteksi.\n• Naikkan bertahap. Bila suara mulai pecah, turunkan 1–2 dB.\n• Lantang tidak dapat menembus batas fisik speaker; ia menaikkan sinyal sebelum masuk ke amplifier.</string>
+</resources>
